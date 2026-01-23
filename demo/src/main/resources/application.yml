@@ -1,1 +1,23 @@
-spring.application.name=spring-curso
+spring:
+  application:
+    name: demo
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/spring?useTimezone=true&serverTimezone=UTC
+    username: root
+    password: admin123
+  jpa:
+    hibernate:
+      ddl-auto: update #update -> auto att
+    properties:
+      hibernate:
+    show-sql: false
+    open-in-view: false
+logging:
+  level:
+#    root: DEBUG
+    spring.curso.demo: DEBUG
+spring-doc:
+  paths-to-match: /v1/**/**
+  swagger-ui:
+    use-root-path: true
